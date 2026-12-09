@@ -1,112 +1,158 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Adam Aden  My Habibi  🥺👉👈</title>
+<title>For Adam Aden 💜</title>
 <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Arial', sans-serif; }
   body {
-   background: linear-gradient(135deg, #e9d5ff, #ddd6fe, #c4b5fd, #fbcfe8);
-    font-family: Arial, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     min-height: 100vh;
-    margin: 0;
-    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #e9d5ff, #ddd6fe, #c4b5fd, #fbcfe8);
+    padding: 20px;
   }
   .card {
-    background: Purple;
-    padding: 28px;
-    border-radius: 28px;
-    box-shadow: 0 15px 40px rgba(255,77,136,0.25);
-    max-width: 400px;
+    background: white;
     width: 100%;
+    max-width: 420px;
+    border-radius: 30px;
+    padding: 35px 25px;
     text-align: center;
+    box-shadow: 0 20px 50px rgba(147, 51, 234, 0.25);
   }
-  h1 { color: #ff4d88; font-size: 26px; margin: 10px 0; }
-  p { color: #555; font-size: 16px; line-height: 1.5; }
-  .slide { display: none; }
-  .slide.active { display: block; animation: pop 0.4s ease; }
-  @keyframes pop { from { opacity:0; transform: scale(0.95);} to { opacity:1; transform: scale(1);} }
-  .budget {
-    background: #fff0f5;
-    border-radius: 18px;
-    padding: 15px;
-    text-align: left;
-    margin: 15px 0;
+  .emoji-big { font-size: 60px; margin-bottom: 10px; }
+  h1 {
+    color: #9333ea;
+    font-size: 28px;
+    line-height: 1.2;
+    margin-bottom: 10px;
   }
-  .row { display:flex; justify-content:space-between; padding: 8px 0; border-bottom: 1px dashed #ffc2d9; font-size: 16px; }
-  .row:last-child { border:none; }
-  .total { display:flex; justify-content:space-between; font-weight:bold; font-size:19px; color:#ff4d88; padding-top:10px; }
-  button {
-    border:none; padding: 13px 24px; border-radius: 25px;
-    font-size: 16px; cursor:pointer; margin: 5px; font-weight:bold;
+  h2 {
+    color: #a855f7;
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+  p {
+    color: #6b21a8;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+  .box {
+    background: #f5f3ff;
+    border: 2px dashed #c4b5fd;
+    border-radius: 20px;
+    padding: 18px;
+    margin: 20px 0;
+  }
+  .box p { margin-bottom: 5px; }
+  .price {
+    font-size: 32px;
+    font-weight: bold;
+    color: #9333ea;
+  }
+  .btn-yes {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 50px;
     background: linear-gradient(135deg, #a855f7, #ec4899);
-color: white;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 10px 20px rgba(168, 85, 247, 0.35);
   }
-  .next { background:#ff4d88; color:white; width:100%; }
-  .yes { background:#ff4d88; color:white; }
-  .no { background:#eee; color:#333; }
-  .small { font-size:13px; color:#999; }
-  .mpesa { background:#e8ffe8; border:2px dashed #22aa55; padding:12px; border-radius:15px; color:#1a7a3a; font-size:19px; font-weight:bold; margin-top:10px; }
+  .btn-no {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 50px;
+    background: #ede9fe;
+    color: #7c3aed;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  .small { font-size: 13px; color: #a78bfa; margin-top: 15px; }
+  .slide { display: none; }
+  .slide.active { display: block; }
 </style>
 </head>
 <body>
+
 <div class="card">
 
   <!-- SLIDE 1 -->
-  <div class="slide active" id="s1">
-    <div style="font-size:60px;">💌</div>
-    <h1>Hi Theree </h1>
-    <p>It's Mee ... Vivianne 🙂<br>I said lemme put some effort this time and create a little sth.</p>
-    <p><b>Please don't say no  owkieeee🥺👉👈</b></p>
-    <button class="next" onclick="show(2)">Open Presentation ➜</button>
+  <div class="slide active" id="slide1">
+    <div class="emoji-big">💜💅✨</div>
+    <h1>Hi Adams,</h1>
+    <h2>We need to talk...</h2>
+    <p>It's that time again, my habibi.<br>This girl needs some maintenance 🥺👉👈</p>
+    <button class="btn-yes" onclick="showSlide(2)">Continue 💜</button>
   </div>
 
   <!-- SLIDE 2 -->
-  <div class="slide" id="s2">
-    <div style="font-size:50px;">💅</div>
-    <h1>My little  Budget</h1>
-    <p>I just wanna look cute with some of your funds 😁 kidogo tu cause you know you are a BIG BOSS 😌.</p>
-    <div class="budget">
-      <div class="row"><span>💅 Mani</span><span>Ksh 1,500</span></div>
-      <div class="row"><span>🦶 Pedi</span><span>Ksh 1,000</span></div>
-      <div class="row"><span>🚌 Transport</span><span>Ksh 500</span></div>
-      <div class="total"><span>TOTAL</span><span>Ksh 3,000</span></div>
+  <div class="slide" id="slide2">
+    <div class="emoji-big">💸💕</div>
+    <h1>Maintenance List</h1>
+    <div class="box">
+      <p>💅 Nails Kshs 2500 </p>
+      <p>💇🏾‍♀️ Hair ~To be discussed </p>
+      <p>✨ Lashes & Brows Kshs 1000</p>
+      <p>🧴 Skin Care  mhhh</p>
+      <p>🛍️ A little shopping1000</p>
     </div>
-    <p class="small">Very affordable. Very reasonable. Very cute.</p>
-    <button class="next" onclick="show(3)">Next ➜</button>
+    <p>All for your pretty girl, so I can stay cute for you 😍</p>
+    <button class="btn-yes" onclick="showSlide(3)">4500💜</button>
+    <button class="btn-no" onclick="showSlide(1)">Back</button>
   </div>
 
   <!-- SLIDE 3 -->
-  <div class="slide" id="s3">
-    <div style="font-size:55px;">🥺</div>
-    <h1>So... Will You Send?</h1>
-    <p>Ksh 3,000 only imagine.<br> Thank you in Advancee.</p>
-    <button class="yes" onclick="yesClick()">YES, SENDING NOW 💸</button>
-    <button class="no" id="noBtn" onclick="noClick()">No 🙄</button>
-    <p id="msg" style="font-weight:bold; color:#ff4d88; margin-top:15px;"></p>
-    <div id="mpesaBox" style="display:none;" class="mpesa">
-      M-PESA: 0703389484<br><span style="font-size:14px; font-weight:normal;">Name: Mungai Vivian</span>
+  <div class="slide" id="slide3">
+    <div class="emoji-big">🥺💜</div>
+    <h1>Will you send it?</h1>
+    <div class="box">
+      <p>Total Maintenance</p>
+      <div class="price">KSh 4500</div>
+      <p>M-PESA: 0703389484</p>
     </div>
+    <p>Please habibi? I promise to send you cute pics after 😘</p>
+    <button class="btn-yes" onclick="showSlide(4)">YES, I WILL SEND 💜</button>
+    <button class="btn-no" id="noBtn" onmouseover="moveNo()">No 😤</button>
   </div>
 
+  <!-- SLIDE 4 -->
+  <div class="slide" id="slide4">
+    <div class="emoji-big">😍💜💸</div>
+    <h1>YAYYYY!!!</h1>
+    <p>Thank you Habibi<br>You are the best ever! 🥹💕</p>
+    <p>Send to M-PESA:<br><b>0703389484</b><br>Vivianne 💜</p>
+    <button class="btn-yes" onclick="alert('I love you Adams! 💜')">I Love You 💜</button>
+  </div>
+
+  <p class="small">Made with love by Vivianne 💜 for Adams</p>
 </div>
 
 <script>
-  function show(n){
-    document.querySelectorAll('.slide').forEach(s => s.classList.remove('active'));
-    document.getElementById('s'+n).classList.add('active');
-  }
-  function yesClick(){
-    document.getElementById('msg').innerHTML = "YAAAY! I knew you loved me 😍💕<br>Thank you baby, I’ll send you pics after 💅";
-    document.getElementById('mpesaBox').style.display = "block";
-  }
-  function noClick(){
-    document.getElementById('msg').innerHTML = "Wrong answer baby, try again 😤💕";
-    let btn = document.getElementById('noBtn');
-    btn.style.transform = "scale(0.8)";
-  }
+function showSlide(n) {
+  document.querySelectorAll('.slide').forEach(s => s.classList.remove('active'));
+  document.getElementById('slide' + n).classList.add('active');
+}
+function moveNo() {
+  const btn = document.getElementById('noBtn');
+  btn.style.position = 'relative';
+  btn.style.left = (Math.random() * 60 - 30) + 'px';
+  btn.style.top = (Math.random() * 20 - 10) + 'px';
+}
 </script>
+
 </body>
 </html>
