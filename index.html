@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Adams Aden 💕</title>
+<style>
+  body {
+    background: linear-gradient(135deg, #ffe6f0, #ffd6e7);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 15px;
+  }
+  .card {
+    background: white;
+    padding: 28px;
+    border-radius: 28px;
+    box-shadow: 0 15px 40px rgba(255,77,136,0.25);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+  }
+  h1 { color: #ff4d88; font-size: 26px; margin: 10px 0; }
+  p { color: #555; font-size: 16px; line-height: 1.5; }
+  .slide { display: none; }
+  .slide.active { display: block; animation: pop 0.4s ease; }
+  @keyframes pop { from { opacity:0; transform: scale(0.95);} to { opacity:1; transform: scale(1);} }
+  .budget {
+    background: #fff0f5;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: left;
+    margin: 15px 0;
+  }
+  .row { display:flex; justify-content:space-between; padding: 8px 0; border-bottom: 1px dashed #ffc2d9; font-size: 16px; }
+  .row:last-child { border:none; }
+  .total { display:flex; justify-content:space-between; font-weight:bold; font-size:19px; color:#ff4d88; padding-top:10px; }
+  button {
+    border:none; padding: 13px 24px; border-radius: 25px;
+    font-size: 16px; cursor:pointer; margin: 5px; font-weight:bold;
+  }
+  .next { background:#ff4d88; color:white; width:100%; }
+  .yes { background:#ff4d88; color:white; }
+  .no { background:#eee; color:#333; }
+  .small { font-size:13px; color:#999; }
+  .mpesa { background:#e8ffe8; border:2px dashed #22aa55; padding:12px; border-radius:15px; color:#1a7a3a; font-size:19px; font-weight:bold; margin-top:10px; }
+</style>
+</head>
+<body>
+<div class="card">
+
+  <!-- SLIDE 1 -->
+  <div class="slide active" id="s1">
+    <div style="font-size:60px;">💌</div>
+    <h1>Hi Adams Aden 💕</h1>
+    <p>It's Vivianne...<br>I made you a small presentation because I have a very serious request.</p>
+    <p><b>Please don't say no 🥺👉👈</b></p>
+    <button class="next" onclick="show(2)">Open Presentation ➜</button>
+  </div>
+
+  <!-- SLIDE 2 -->
+  <div class="slide" id="s2">
+    <div style="font-size:50px;">💅</div>
+    <h1>Maintenance Budget</h1>
+    <p>Your girl just wants to look cute FOR YOU, baby.</p>
+    <div class="budget">
+      <div class="row"><span>💅 Manicure</span><span>Ksh 1,500</span></div>
+      <div class="row"><span>🦶 Pedicure</span><span>Ksh 1,000</span></div>
+      <div class="row"><span>🚌 Transport</span><span>Ksh 500</span></div>
+      <div class="total"><span>TOTAL</span><span>Ksh 3,000</span></div>
+    </div>
+    <p class="small">Very affordable. Very reasonable. Very cute.</p>
+    <button class="next" onclick="show(3)">Next ➜</button>
+  </div>
+
+  <!-- SLIDE 3 -->
+  <div class="slide" id="s3">
+    <div style="font-size:55px;">🥺</div>
+    <h1>So... Will You Send?</h1>
+    <p>Ksh 3,000 only baby.<br>For your beautiful Vivianne.</p>
+    <button class="yes" onclick="yesClick()">YES, SENDING NOW 💸</button>
+    <button class="no" id="noBtn" onclick="noClick()">No 🙄</button>
+    <p id="msg" style="font-weight:bold; color:#ff4d88; margin-top:15px;"></p>
+    <div id="mpesaBox" style="display:none;" class="mpesa">
+      M-PESA: 0703389484<br><span style="font-size:14px; font-weight:normal;">Name: Vivianne</span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function show(n){
+    document.querySelectorAll('.slide').forEach(s => s.classList.remove('active'));
+    document.getElementById('s'+n).classList.add('active');
+  }
+  function yesClick(){
+    document.getElementById('msg').innerHTML = "YAAAY! I knew you loved me 😍💕<br>Thank you baby, I’ll send you pics after 💅";
+    document.getElementById('mpesaBox').style.display = "block";
+  }
+  function noClick(){
+    document.getElementById('msg').innerHTML = "Wrong answer baby, try again 😤💕";
+    let btn = document.getElementById('noBtn');
+    btn.style.transform = "scale(0.8)";
+  }
+</script>
+</body>
+</html>
